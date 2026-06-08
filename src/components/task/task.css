@@ -1,0 +1,76 @@
+.task  {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    background-color: #575555;
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    transition:  opacity 0.2s ease;
+}
+
+.task.checked {
+    opacity: 0.3;
+}
+
+
+
+
+.task .spanDiv {
+    flex-grow: 1;
+    
+}
+
+.task .spanDiv span {
+    position: relative;
+}
+
+.task .spanDiv span::before {
+    position: absolute;
+    width: 0;
+    height: 1px; 
+    background-color: #fff;
+content: "";
+    top: 60%;
+    transition: width 0.2s ease;
+}
+
+.task.checked .spanDiv span::before {
+    text-decoration: line-through;
+    width: 100%;
+}
+
+
+
+.task .actionsDiv {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.task .actionsDiv .icon{
+    color: #fff;
+    height: 16px;
+    width: 16px;
+}   
+
+
+
+.task span {
+    color: #fff;
+}
+
+.task .editForm {
+    flex-grow: 1;
+}
+
+.task .editForm input {
+    width: 100%;
+    outline: none;
+    border: none;
+    background-color: lightgrey;
+    font-size: 14px;
+    padding: 5px;
+    border-radius: 5px;
+}
